@@ -61,17 +61,27 @@ The prototype covers the full journey: landing, check-in, personal map, practice
 
 ## Contributors welcome · Приглашаем разработчиков
 
-**EN** — We are looking for enthusiastic developers who want to help this project grow. FOXLISI is built by a small team and we welcome people who care about calm, honest, privacy-first products: frontend, backend, accessibility, content, and testing.
+**EN** — FOXLISI is built by a small team, and we are looking for people who care about calm, honest, privacy-first products. Contribution starts with a short conversation: write to [@dmitrikol](https://github.com/dmitrikol) or open an issue describing what you would like to work on. Active contributors get push access to the private repository, and we are happy to walk through the architecture first.
 
-The application code is private, so contributing starts with a short conversation. Write to the maintainer on GitHub ([@dmitrikol](https://github.com/dmitrikol)) or open an issue in this repository describing what you would like to work on. We will invite active contributors to the private repository with push access, and we are happy to give a walkthrough of the architecture first.
+Who we need:
 
-What helps us most right now: accessibility reviews, test coverage, Russian and English copy editing, additional practice scripts reviewed by practitioners, and performance work.
+- **Developers (frontend and backend)** — Next.js, React, TypeScript, Supabase, tests. Fixing bugs, improving reliability, accessibility and performance.
+- **Designers (UI and UX)** — the frontend still has rough edges. Help with visual hierarchy, mobile layouts, the design system, states and motion, and making long forms feel calm.
+- **Practice specialists** — people who actually teach or practise meditation, breathwork or gentle movement. Help write and adapt the scripts so they match the product's tone and safety rules: no medical claims, no breath retention, nothing that asks anyone to push through pain.
+- **Mobile developers (future)** — we plan iOS and Android apps. Experience with React Native or native development is welcome for the later phases.
 
-**RU** — Мы ищем увлечённых разработчиков, которые хотят помочь проекту расти. FOXLISI делает небольшая команда, и мы рады людям, которым близки спокойные, честные продукты с приоритетом приватности: фронтенд, бэкенд, доступность, контент и тестирование.
+What helps us most right now: accessibility reviews, test coverage, Russian and English copy editing, and the design and practice roles above.
 
-Код приложения приватный, поэтому участие начинается с короткого разговора. Напишите мейнтейнеру в GitHub ([@dmitrikol](https://github.com/dmitrikol)) или откройте issue в этом репозитории и расскажите, чем хотели бы заняться. Активным участникам мы выдаём доступ к приватному репозиторию с правом пуша и можем сначала провести экскурсию по архитектуре.
+**RU** — FOXLISI делает небольшая команда, и мы рады людям, которым близки спокойные, честные продукты с приоритетом приватности. Участие начинается с короткого разговора: напишите мейнтейнеру в GitHub ([@dmitrikol](https://github.com/dmitrikol)) или откройте issue в этом репозитории и расскажите, чем хотели бы заняться. Активным участникам мы выдаём доступ к приватному репозиторию с правом пуша и можем сначала провести экскурсию по архитектуре.
 
-Что особенно полезно сейчас: аудит доступности, покрытие тестами, редактура русских и английских текстов, дополнительные сценарии практик с проверкой у практикующих специалистов и работа над производительностью.
+Кто нам нужен:
+
+- **Разработчики (фронтенд и бэкенд)** — Next.js, React, TypeScript, Supabase, тесты. Поиск и исправление ошибок, надёжность, доступность, производительность.
+- **Дизайнеры (UI и UX)** — фронтенду ещё далеко до идеала. Нужна помощь с визуальной иерархией, мобильными макетами, дизайн-системой, состояниями и анимациями, а также с тем, чтобы длинные формы ощущались спокойными.
+- **Специалисты по практикам** — люди, которые реально преподают или практикуют медитацию, дыхательные практики или мягкое движение. Помогите писать и адаптировать сценарии под тон продукта и правила безопасности: без медицинских обещаний, без задержек дыхания, без «терпите боль».
+- **Мобильные разработчики (на будущее)** — мы планируем приложения для iOS и Android. Опыт с React Native или нативными технологиями пригодится на следующих этапах.
+
+Что особенно полезно сейчас: аудит доступности, покрытие тестами, редактура русских и английских текстов, а также дизайн и работа со сценариями практик.
 
 ## Access · Доступ
 
