@@ -43,6 +43,10 @@ FOXLISI построен вокруг одной идеи: вам не нуже�
 | ![Landing page on desktop](screenshots/landing-desktop.jpg) | ![Check-in on desktop](screenshots/checkin-desktop.jpg) |
 | ![Landing page on mobile](screenshots/landing-mobile.jpg) | ![Check-in on mobile](screenshots/checkin-mobile.jpg) |
 
+| Practice player · Плеер практик | Progress · Прогресс | Account · Аккаунт |
+| --- | --- | --- |
+| ![Practice player during Slow Breathing](screenshots/practice-desktop.jpg) | ![Progress screen with activity, calendar and charts](screenshots/progress-desktop.jpg) | ![Account screen with profile and password change](screenshots/account-desktop.jpg) |
+
 ## Technology · Технологии
 
 Next.js App Router, React, TypeScript, Tailwind CSS, Supabase (Postgres and Auth), Vitest and React Testing Library. Server-only data access, httpOnly session cookies, and row-level security.
