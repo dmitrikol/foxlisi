@@ -1,52 +1,76 @@
 # FOXLISI
 
-A calm, private web app that helps you understand how you feel and find a short practice that fits the moment.
+**EN** — A calm, private web app that helps you understand how you feel and find a short practice that fits the moment.
+
+**RU** — Спокойное приватное веб-приложение, которое помогает понять своё состояние и найти короткую практику, подходящую именно сейчас.
 
 FOXLISI is built around one idea: you do not need more advice, you need a small, precise next step. Five quick questions lead to three practices chosen for your state, your goal, and the time you actually have.
 
-> The source code lives in a private repository. This repository is the public description of the product: no application code is published here.
+FOXLISI построен вокруг одной идеи: вам не нужен ещё один поток советов — нужен маленький точный следующий шаг. Пять коротких вопросов приводят к трём практикам, подобранным под ваше состояние, цель и реально доступное время.
 
-## How it works
+> **EN** — The source code lives in a private repository. This repository is the public description of the product: no application code is published here.
+>
+> **RU** — Исходный код находится в приватном репозитории. Этот репозиторий — публичное описание продукта: код приложения здесь не публикуется.
 
-1. **Check in.** Answer five questions about mood, energy, tension, your goal, and available time.
-2. **Get your map.** Receive one primary practice and two alternatives, each with a short explanation of why it was chosen.
-3. **Practice.** Follow a timed, step-by-step guided session with a countdown timer, pause and resume, and optional browser narration.
-4. **Reflect.** Share how you feel afterwards and see a gentle before/after summary.
-5. **Notice patterns.** View your activity, a calendar of completed practices, experience charts, and plain-language insights.
+## How it works · Как это работает
 
-## What is inside
+1. **Check in · Чек-ин.** Answer five questions about mood, energy, tension, your goal, and available time. · Пять вопросов о настроении, энергии, напряжении, цели и доступном времени.
+2. **Get your map · Получите карту.** One primary practice and two alternatives, each with a short explanation of why it was chosen. · Одна основная практика и две альтернативы — с объяснением, почему они выбраны.
+3. **Practice · Практика.** A timed, step-by-step guided session with a countdown timer, pause and resume, and optional browser narration. · Пошаговая сессия с таймером, паузой и необязательной озвучкой в браузере.
+4. **Reflect · Отметьте результат.** Share how you feel afterwards and see a gentle before/after summary. · Расскажите, как вы себя чувствуете после, и посмотрите мягкое сравнение «до → после».
+5. **Notice patterns · Замечайте закономерности.** Activity, a calendar of completed practices, experience charts, and plain-language insights. · Активность, календарь практик, графики состояния и простые наблюдения.
 
-- **Nine practices** across three directions: BREATH, BODY, and MIND.
-- **Deterministic recommendations** — the same answers always produce the same result, with no hidden randomness.
-- **Text Mode by default**, with optional narration through the browser's Web Speech API. No audio files, no speech sent to a server.
-- **Honest feedback:** subjective before/after values, never a claim that a practice caused a change.
-- **Personal history:** activity, calendar, charts, preferences, and insights that appear only when there is enough data.
-- **Real accounts:** email and password sign up and sign in, optional anonymous use, automatic merging of earlier anonymous history, password change, sign out, and permanent account deletion.
-- **Plain-language Privacy and Terms** pages written for a real person, not a lawyer.
-- **Premium preview:** a description of what a future plan could add. Nothing is sold, and no prices or dates are promised.
+## What is inside · Что внутри
 
-## Privacy stance
+- **Nine practices · Девять практик** across three directions: BREATH, BODY, and MIND. · Три направления: BREATH, BODY, MIND.
+- **Deterministic recommendations · Детерминированные рекомендации** — the same answers always produce the same result, with no hidden randomness. · Одинаковые ответы всегда дают одинаковый результат, без скрытой случайности.
+- **Text Mode by default · Текстовый режим по умолчанию**, with optional narration through the browser's Web Speech API. No audio files, no speech sent to a server. · Плюс необязательная озвучка через Web Speech API: без аудиофайлов и без отправки речи на сервер.
+- **Honest feedback · Честная обратная связь:** subjective before/after values, never a claim that a practice caused a change. · Субъективные значения «до/после», без утверждений, что практика стала причиной изменений.
+- **Personal history · Личная история:** activity, calendar, charts, preferences, and insights that appear only when there is enough data. · Активность, календарь, графики, предпочтения и инсайты — только когда данных достаточно.
+- **Real accounts · Настоящие аккаунты:** email and password sign up and sign in, optional anonymous use, automatic merging of earlier anonymous history, password change, sign out, and permanent account deletion. · Регистрация и вход по email и паролю, анонимный режим, автоматическое слияние прежней анонимной истории, смена пароля, выход и полное удаление аккаунта.
+- **Plain-language Privacy and Terms · Понятные страницы Privacy и Terms**, written for a real person, not a lawyer. · Написаны для человека, а не для юриста.
+- **Premium preview · Превью Premium:** a description of what a future plan could add. Nothing is sold, and no prices or dates are promised. · Описание того, что мог бы добавить будущий тариф. Ничего не продаётся, цены и даты не обещаются.
 
-- Anonymous use is the default; no account is required to start.
-- Personal answers never appear in the address bar.
-- No advertising, no third-party analytics, no tracking pixels.
-- Nothing is sold. The app collects no payment details.
+## Privacy stance · Приватность
 
-## Screens
+- **EN** — Anonymous use is the default; no account is required to start. Personal answers never appear in the address bar. No advertising, no third-party analytics, no tracking pixels. Nothing is sold; the app collects no payment details.
+- **RU** — Анонимный режим по умолчанию: для старта аккаунт не нужен. Личные ответы не попадают в адресную строку. Нет рекламы, сторонней аналитики и трекинг-пикселей. Ничего не продаётся, платёжные данные не собираются.
 
-| Landing | Check-in |
+## Screens · Экраны
+
+| Landing · Лендинг | Check-in · Чек-ин |
 | --- | --- |
 | ![Landing page on desktop](screenshots/landing-desktop.jpg) | ![Check-in on desktop](screenshots/checkin-desktop.jpg) |
 | ![Landing page on mobile](screenshots/landing-mobile.jpg) | ![Check-in on mobile](screenshots/checkin-mobile.jpg) |
 
-## Technology
+## Technology · Технологии
 
 Next.js App Router, React, TypeScript, Tailwind CSS, Supabase (Postgres and Auth), Vitest and React Testing Library. Server-only data access, httpOnly session cookies, and row-level security.
 
-## Status
+Next.js App Router, React, TypeScript, Tailwind CSS, Supabase (Postgres и Auth), Vitest и React Testing Library. Доступ к данным только на сервере, httpOnly cookie сессии и row-level security.
+
+## Status · Статус
 
 The prototype covers the full journey: landing, check-in, personal map, practice player with narration, feedback, accounts, account deletion, progress, legal pages, and the Premium preview. Payments and a larger practice library are deliberately out of scope for now.
 
-## Access
+Прототип покрывает весь путь: лендинг, чек-ин, персональная карта, плеер практик с озвучкой, обратная связь, аккаунты, удаление аккаунта, прогресс, юридические страницы и превью Premium. Платежи и расширение библиотеки практик сознательно отложены.
 
-The code is private by design. If you are interested in the implementation, collaboration, or a walkthrough, contact the maintainer through GitHub.
+## Contributors welcome · Приглашаем разработчиков
+
+**EN** — We are looking for enthusiastic developers who want to help this project grow. FOXLISI is built by a small team and we welcome people who care about calm, honest, privacy-first products: frontend, backend, accessibility, content, and testing.
+
+The application code is private, so contributing starts with a short conversation. Write to the maintainer on GitHub ([@dmitrikol](https://github.com/dmitrikol)) or open an issue in this repository describing what you would like to work on. We will invite active contributors to the private repository with push access, and we are happy to give a walkthrough of the architecture first.
+
+What helps us most right now: accessibility reviews, test coverage, Russian and English copy editing, additional practice scripts reviewed by practitioners, and performance work.
+
+**RU** — Мы ищем увлечённых разработчиков, которые хотят помочь проекту расти. FOXLISI делает небольшая команда, и мы рады людям, которым близки спокойные, честные продукты с приоритетом приватности: фронтенд, бэкенд, доступность, контент и тестирование.
+
+Код приложения приватный, поэтому участие начинается с короткого разговора. Напишите мейнтейнеру в GitHub ([@dmitrikol](https://github.com/dmitrikol)) или откройте issue в этом репозитории и расскажите, чем хотели бы заняться. Активным участникам мы выдаём доступ к приватному репозиторию с правом пуша и можем сначала провести экскурсию по архитектуре.
+
+Что особенно полезно сейчас: аудит доступности, покрытие тестами, редактура русских и английских текстов, дополнительные сценарии практик с проверкой у практикующих специалистов и работа над производительностью.
+
+## Access · Доступ
+
+**EN** — The code is private by design. If you are interested in the implementation, collaboration, or a walkthrough, contact the maintainer through GitHub.
+
+**RU** — Код закрыт осознанно. Если вам интересна реализация, сотрудничество или экскурсия по проекту — напишите мейнтейнеру в GitHub.
